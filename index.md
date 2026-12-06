@@ -57,6 +57,7 @@ I am interested in collective intelligence in a broad sense, with a particular f
 <details>
 <summary>Japanese</summary>
 <ul>
+    <li><a href="https://sites.google.com/view/hbes-j2026okinawa/">19th Conference of Human Behavior &amp; Evolution Society of Japan (HBES-J 2026)</a>, Okinawa, JPN (2026). <strong>Young Presentation Award</strong>.</li>
     <li><a href="https://www.socialpsychology.jp/conf2025/">66th Conference of the Japanese Society of Social Psychology</a>, Tokyo, JPN (2025).</li>
     <li><a href="https://pub.confit.atlas.jp/ja/event/jpa2024">88th Annual Convention of the Japanese Psychological Association</a>, Kumamoto, JPN (2024).</li>
     <li><a href="https://www.socialpsychology.jp/conf2024/">65th Conference of the Japanese Society of Social Psychology</a>, Tokyo, JPN (2024).</li>

@@ -61,6 +61,7 @@ lang: ja
 <details>
 <summary>日本語</summary>
 <ul>
+    <li><strong>森隆太郎</strong>・豊川航「行動と社会的選好の二重適応が生む協力の履歴依存性」, <a href="https://sites.google.com/view/hbes-j2026okinawa/">日本人間行動進化学会第19回大会（HBES-J 2026）</a>, 沖縄, 2026年11月. <span class="award">若手発表賞</span></li>
     <li><strong>森隆太郎</strong>・金惠璘・亀田達也「問題と情報源についての二重の不確実性下での社会学習」, <a href="https://www.socialpsychology.jp/conf2025/">日本社会心理学会第66回大会</a>, 東京, 2025年9月.</li>
     <li><strong>森隆太郎</strong>・菅沼秀蔵・亀田達也「情報的な同調は、似て異なる状況に波及するほど深いか？」, <a href="https://pub.confit.atlas.jp/ja/event/jpa2024/presentation/3A-13">日本心理学会第88回大会</a>, ポスター発表, 熊本, 2024年9月.</li>
     <li><strong>森隆太郎</strong>・花木伸行・亀田達也「リアルタイム下の協働における能動と応報」, <a href="https://www.socialpsychology.jp/conf2024/">日本社会心理学会第65回大会</a>, 口頭発表, 東京, 2024年9月.</li>
